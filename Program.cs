@@ -1,5 +1,6 @@
 ﻿using System;
 
+
 namespace MethodExtraction
 {
     class Program
